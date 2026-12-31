@@ -1,0 +1,9 @@
+﻿name = "hotel-crm"
+compatibility_date = "2026-12-31"
+compatibility_flags = ["nodejs_compat"]
+pages_build_output_dir = "./public"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "hotel-crm-db"
+database_id = "596ed1bb-0a02-4996-ac5c-8795e6366df8"
